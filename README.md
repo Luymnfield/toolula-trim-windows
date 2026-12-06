@@ -1,5 +1,7 @@
 # Toolula Trim for Windows
 
+https://toolula.com/
+
 A safe, fast cleaner for Windows (WPF, .NET 10, Windows 10 / 11).
 It ships as a single `ToolulaTrim.exe` (x64, self-contained, nothing to install): it runs directly on regular PCs, and Windows 11 on ARM (Snapdragon etc.) runs it through the built-in x64 emulation.
 It matches the Mac version of Toolula Trim: it scans first and shows you everything; nothing is removed until you confirm. Items go to the Recycle Bin by default and every clean-up can be undone.
